@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TALE-X Art Fest 2026 | Markaz Emirates Home for Kashmir Students</title>
+<meta name="description" content="TALE-X Art Fest, 22–24 December 2026, Markaz Emirates Home for Kashmir Students, Kerala.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,800&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0c2a2e; --ink2:#12383d; --ivory:#f6efdf; --saffron:#e8a62c;
+  --chinar:#c0452f; --lake:#3a8d94; --mute:#b9c7c4;
+  --serif:'Fraunces',Georgia,serif; --sans:'Hind','Segoe UI',Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--ink);color:var(--ivory);line-height:1.6;font-size:17px;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--saffron);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+section{padding:84px 0}
+h2{font-family:var(--serif);font-weight:800;font-size:clamp(30px,5vw,48px);line-height:1.1;margin-bottom:14px}
+.lead{color:var(--mute);max-width:60ch}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(12,42,46,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(232,166,44,.25)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+nav b{font-family:var(--serif);font-size:20px;color:var(--saffron);letter-spacing:.04em}
+nav ul{display:flex;gap:22px;list-style:none;font-size:15px}
+nav a{text-decoration:none;color:var(--mute)}
+nav a:hover{color:var(--saffron)}
+@media(max-width:640px){nav ul li:not(:last-child){display:none}}
+
+/* hero */
+.hero{position:relative;min-height:92vh;display:flex;align-items:center;text-align:center;padding:70px 0;
+  background:
+   radial-gradient(circle at 50% 40%,rgba(58,141,148,.35),transparent 60%),
+   var(--ink)}
+.pattern{position:absolute;inset:0;opacity:.14;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23e8a62c' stroke-width='1.2'%3E%3Crect x='16' y='16' width='48' height='48'/%3E%3Crect x='16' y='16' width='48' height='48' transform='rotate(45 40 40)'/%3E%3Ccircle cx='40' cy='40' r='6'/%3E%3C/g%3E%3C/svg%3E")}
+.hero .wrap{position:relative}
+.org{font-size:15px;color:var(--saffron);margin-bottom:6px}
+.bismi{font-family:var(--serif);color:var(--mute);font-size:15px;margin-bottom:22px}
+.logo{font-family:var(--serif);font-weight:800;font-size:clamp(70px,19vw,200px);line-height:.95;letter-spacing:.02em;
+  display:flex;justify-content:center;align-items:center;color:var(--ivory)}
+.logo svg{animation:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tag{font-family:var(--serif);font-size:clamp(18px,3vw,26px);margin:14px 0 28px;color:var(--ivory)}
+.dates{display:inline-flex;gap:0;border:2px solid var(--saffron);border-radius:6px;overflow:hidden;margin-bottom:10px}
+.dates div{padding:12px 24px;text-align:center}
+.dates div+div{border-left:2px solid var(--saffron)}
+.dates strong{display:block;font-family:var(--serif);font-size:38px;line-height:1;color:var(--saffron)}
+.dates span{font-size:14px;color:var(--mute)}
+.month{font-size:18px;margin-bottom:30px}
+.count{display:flex;justify-content:center;gap:12px;margin-bottom:34px}
+.count div{background:var(--ink2);border:1px solid rgba(255,255,255,.12);border-radius:8px;min-width:78px;padding:12px 8px}
+.count b{display:block;font-family:var(--serif);font-size:32px;line-height:1}
+.count small{font-size:13px;color:var(--mute)}
+.btn{display:inline-block;background:var(--saffron);color:var(--ink);font-weight:600;padding:14px 30px;border-radius:6px;text-decoration:none;margin:4px}
+.btn:hover{background:var(--ivory)}
+.btn.ghost{background:none;color:var(--ivory);border:2px solid var(--ivory)}
+.btn.ghost:hover{background:var(--ivory);color:var(--ink)}
+
+/* about */
+.about{background:var(--ivory);color:var(--ink)}
+.about .lead{color:#3b5357}
+.about .grid{display:grid;grid-template-columns:1.2fr 1fr;gap:44px;align-items:center}
+.quote{background:var(--ink);color:var(--ivory);padding:30px;border-radius:10px;border-left:6px solid var(--chinar)}
+.quote p{font-family:var(--serif);font-size:20px;line-height:1.4}
+.quote small{display:block;margin-top:14px;color:var(--saffron)}
+@media(max-width:760px){.about .grid{grid-template-columns:1fr}}
+
+/* groups */
+.groups{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}
+.g{border-radius:12px;padding:30px 24px;color:var(--ink);position:relative;overflow:hidden}
+.g:nth-child(1){background:var(--saffron)}
+.g:nth-child(2){background:var(--lake);color:var(--ivory)}
+.g:nth-child(3){background:var(--chinar);color:var(--ivory)}
+.g .big{font-family:var(--serif);font-weight:800;font-size:120px;line-height:.9;opacity:.9}
+.g h3{font-family:var(--serif);font-size:24px;margin-top:6px}
+.g p{font-size:15px;margin-top:6px;opacity:.9}
+@media(max-width:760px){.groups{grid-template-columns:1fr}.g .big{font-size:84px}}
+
+/* programs */
+.programs{background:var(--ink2)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}
+.filters button{font:inherit;color:var(--ivory);background:none;border:1.5px solid rgba(246,239,223,.4);border-radius:30px;padding:8px 20px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--saffron);border-color:var(--saffron);color:var(--ink);font-weight:600}
+.plist{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.p{background:var(--ink);border:1px solid rgba(255,255,255,.1);border-top:4px solid var(--saffron);border-radius:8px;padding:20px}
+.p[data-c="nasheed"]{border-top-color:var(--lake)}
+.p[data-c="art"]{border-top-color:var(--chinar)}
+.p[data-c="knowledge"]{border-top-color:var(--ivory)}
+.p h3{font-family:var(--serif);font-size:20px;line-height:1.2}
+.p span{font-size:14px;color:var(--mute)}
+.p[hidden]{display:none}
+
+/* schedule */
+.days{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px}
+.day{border:1px solid rgba(232,166,44,.4);border-radius:10px;padding:24px}
+.day h3{font-family:var(--serif);font-size:26px;color:var(--saffron)}
+.day small{color:var(--mute)}
+.day ul{list-style:none;margin-top:14px}
+.day li{padding:9px 0;border-top:1px solid rgba(255,255,255,.1);font-size:16px}
+@media(max-width:760px){.days{grid-template-columns:1fr}}
+
+/* venue */
+.venue{background:var(--ivory);color:var(--ink);text-align:center}
+.venue .lead{margin:0 auto 24px;color:#3b5357}
+footer{padding:36px 0;text-align:center;font-size:14px;color:var(--mute);border-top:1px solid rgba(232,166,44,.25)}
+
+/* ===== extra attraction ===== */
+.logo{background:linear-gradient(100deg,#f6efdf 20%,#e8a62c 45%,#f6efdf 70%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:shine 6s ease-in-out infinite}
+@keyframes shine{0%,100%{background-position:100% 0}50%{background-position:0 0}}
+.logo svg{filter:drop-shadow(0 0 18px rgba(232,166,44,.7))}
+.hero::after{content:"";position:absolute;left:50%;top:46%;width:min(720px,90vw);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(232,166,44,.22),transparent 65%);pointer-events:none}
+.stars{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.stars i{position:absolute;bottom:-20px;width:var(--s);height:var(--s);background:var(--saffron);opacity:0;transform:rotate(45deg);animation:rise var(--d) linear var(--l) infinite;box-shadow:0 0 10px var(--saffron)}
+@keyframes rise{0%{opacity:0;transform:translateY(0) rotate(45deg)}15%{opacity:.8}100%{opacity:0;transform:translateY(-105vh) rotate(225deg)}}
+.hero .wrap>*{animation:in .9s cubic-bezier(.2,.7,.2,1) both}
+.hero .wrap>*:nth-child(2){animation-delay:.1s}.hero .wrap>*:nth-child(3){animation-delay:.2s}
+.hero .wrap>*:nth-child(4){animation-delay:.35s}.hero .wrap>*:nth-child(5){animation-delay:.5s}
+.hero .wrap>*:nth-child(n+6){animation-delay:.65s}
+@keyframes in{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.btn{box-shadow:0 0 0 0 rgba(232,166,44,.6);animation:pulse 2.4s infinite;transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn.ghost{animation:none}
+@keyframes pulse{70%{box-shadow:0 0 0 16px rgba(232,166,44,0)}100%{box-shadow:0 0 0 0 rgba(232,166,44,0)}}
+.marq{background:var(--saffron);color:var(--ink);overflow:hidden;white-space:nowrap;transform:rotate(-1.2deg);margin:-14px -20px 0;position:relative;z-index:3;border-block:3px solid var(--ink)}
+.marq div{display:inline-block;padding:14px 0;font-family:var(--serif);font-weight:800;font-size:22px;animation:slide 28s linear infinite}
+.marq span{margin:0 22px}
+@keyframes slide{to{transform:translateX(-50%)}}
+.stats{padding:70px 0 20px}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;text-align:center}
+.stats b{display:block;font-family:var(--serif);font-weight:800;font-size:clamp(42px,8vw,72px);line-height:1;color:var(--saffron)}
+.stats span{color:var(--mute);font-size:16px}
+@media(max-width:640px){.stats .wrap{grid-template-columns:repeat(2,1fr)}}
+.g{transition:transform .3s,box-shadow .3s}
+.g:hover{transform:translateY(-10px) rotate(-1.5deg);box-shadow:0 22px 40px rgba(0,0,0,.45)}
+.g::after{content:"";position:absolute;right:-40px;bottom:-40px;width:150px;height:150px;border:3px solid currentColor;opacity:.25;transform:rotate(45deg)}
+.p{transition:transform .25s,background .25s,border-color .25s}
+.p:hover{transform:translateY(-6px);background:#0f3237;box-shadow:0 14px 28px rgba(0,0,0,.4)}
+.day{transition:background .25s,transform .25s}
+.day:hover{background:rgba(232,166,44,.1);transform:translateY(-6px)}
+.float{position:fixed;right:16px;bottom:16px;z-index:30;background:var(--chinar);color:#fff;font-weight:600;text-decoration:none;padding:13px 22px;border-radius:40px;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.float:hover{background:var(--saffron);color:var(--ink)}
+@media(prefers-reduced-motion:reduce){.logo,.stars i,.hero .wrap>*,.btn,.marq div{animation:none!important}.stars{display:none}}
+
+.logo{position:relative;font-style:italic;font-weight:800;letter-spacing:.01em;padding:0 .1em}
+.logo span{padding-right:.06em}
+.logo em{font-style:italic;-webkit-text-fill-color:var(--chinar);color:var(--chinar);margin:0 .02em}
+.logo svg{position:absolute;left:50%;top:50%;height:1.55em;width:1.55em;margin:0;transform:translate(-50%,-50%);opacity:.22;z-index:-1;filter:none}
+.logo{text-shadow:none}
+nav b{font-style:italic;font-weight:800}
+
+.blk{margin-top:38px}
+.bh{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin-bottom:16px;padding-bottom:10px;border-bottom:2px solid var(--saffron)}
+.bh h3{font-family:var(--serif);font-style:italic;font-weight:800;font-size:clamp(24px,4vw,34px);color:var(--saffron)}
+.bh span{color:var(--mute);font-size:15px}
+.blk[data-c="general"] .bh{border-color:var(--lake)}.blk[data-c="general"] .bh h3{color:#7fd0d6}
+.blk[data-c="more"] .bh{border-color:var(--chinar)}.blk[data-c="more"] .bh h3{color:#ee7b64}
+.blk[data-c="general"] .p{border-top-color:var(--lake)}
+.blk[data-c="more"] .p{border-top-color:var(--chinar)}
+.p{padding:18px 20px;display:flex;align-items:center;min-height:78px}
+.p h3{font-size:19px}
+.blk[hidden]{display:none}
+.soon{margin-top:26px;border:2px dashed rgba(232,166,44,.55);border-radius:12px;padding:40px 22px;text-align:center;color:var(--mute);font-family:var(--serif);font-size:22px}
+.invite{position:relative;max-width:760px;margin:0 auto;background:var(--ink);color:var(--ivory);border-radius:16px;padding:54px 28px;box-shadow:0 30px 60px rgba(12,42,46,.35);outline:3px solid var(--saffron);outline-offset:-14px;overflow:hidden}
+.invite::before,.invite::after{content:"";position:absolute;width:190px;height:190px;border:3px solid var(--saffron);opacity:.28;transform:rotate(45deg)}
+.invite::before{left:-95px;top:-95px}.invite::after{right:-95px;bottom:-95px}
+.invite>*{position:relative}
+.invite .ar{font-family:var(--serif);color:var(--saffron);font-size:22px;margin-bottom:14px}
+.invite .small{color:var(--mute);font-size:16px;max-width:46ch;margin:6px auto}
+.itlx{font-style:italic;font-weight:800;font-size:clamp(60px,15vw,128px)!important;line-height:1;margin:6px 0 10px;color:var(--saffron)}
+.invite .when{font-family:var(--serif);font-weight:800;font-size:clamp(24px,5vw,38px);margin:18px 0 10px}
+.invite .btn{margin-top:22px}
+
+.g{padding:34px 26px 28px;min-height:330px;display:flex;flex-direction:column}
+.g .big{position:absolute;right:-6px;top:-18px;font-size:210px;font-style:italic;opacity:.18;line-height:1}
+.g>*{position:relative}
+.g .gl{font-size:15px;font-weight:600;opacity:.85;margin-top:0}
+.g h3{font-style:italic;font-weight:800;font-size:clamp(40px,6vw,56px);line-height:1;margin-top:14px;letter-spacing:.01em}
+.g .cnt{margin-top:auto;padding-top:34px;display:flex;align-items:baseline;gap:10px}
+.g .cnt b{font-family:var(--serif);font-weight:800;font-size:72px;line-height:1}
+.g .cnt span{font-size:18px}
+.g.ga{background:linear-gradient(150deg,#f0b73c,#d98f12)}
+.g.gb{background:linear-gradient(150deg,#46a1a8,#27686e)}
+.g.gc{background:linear-gradient(150deg,#d4543c,#9a2f1c)}
+@media(max-width:760px){.g{min-height:240px}.g .big{font-size:150px}}
+@media(prefers-reduced-motion:reduce){.logo svg{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <b>TALE-X</b>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#groups">Groups</a></li>
+    <li><a href="#programs">Programs</a></li>
+    <li><a href="#schedule">Schedule</a></li>
+    <li><a href="#register">Register</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero">
+  <div class="pattern" aria-hidden="true"></div>
+  <div class="stars" id="stars" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="org">Markaz Emirates Home for Kashmir Students, Kerala</p>
+    <p class="bismi">بسم الله الرحمن الرحيم</p>
+    <h1 class="logo" aria-label="TALE-X"><svg viewBox="-50 -50 100 100" aria-hidden="true"><g fill="none" stroke="#e8a62c" stroke-width="7" stroke-linejoin="round"><rect x="-30" y="-30" width="60" height="60"/><rect x="-30" y="-30" width="60" height="60" transform="rotate(45)"/></g><circle r="9" fill="#c0452f"/></svg><span>TALE</span><em>-</em><span>X</span></h1>
+    <p class="tag">The Islamic Art Fest. Speak. Recite. Create.</p>
+    <div class="dates" role="group" aria-label="Dates">
+      <div><strong>22</strong><span>Day 1</span></div>
+      <div><strong>23</strong><span>Day 2</span></div>
+      <div><strong>24</strong><span>Day 3</span></div>
+    </div>
+    <p class="month">December 2026</p>
+    <div class="count" id="count" aria-live="off">
+      <div><b id="cd">--</b><small>Days</small></div>
+      <div><b id="ch">--</b><small>Hours</small></div>
+      <div><b id="cm">--</b><small>Minutes</small></div>
+      <div><b id="cs">--</b><small>Seconds</small></div>
+    </div>
+    <a class="btn" href="#register">Register now</a>
+    <a class="btn ghost" href="#programs">See all programs</a>
+  </div>
+</header>
+
+<div class="marq" aria-hidden="true"><div><span>Urdu Naat</span><span>✦</span><span>English Speech</span><span>✦</span><span>Qirath</span><span>✦</span><span>Mushaira</span><span>✦</span><span>Calligraphy</span><span>✦</span><span>Qawwali</span><span>✦</span><span>Burdah Azam</span><span>✦</span><span>Quiz</span><span>✦</span><span>Hifz</span><span>✦</span><span>Group Song</span><span>✦</span><span>Poster Making</span><span>✦</span><span>Waaz Bayan</span><span>✦</span><span>Urdu Naat</span><span>✦</span><span>English Speech</span><span>✦</span><span>Qirath</span><span>✦</span><span>Mushaira</span><span>✦</span><span>Calligraphy</span><span>✦</span><span>Qawwali</span><span>✦</span><span>Burdah Azam</span><span>✦</span><span>Quiz</span><span>✦</span><span>Hifz</span><span>✦</span><span>Group Song</span><span>✦</span><span>Poster Making</span><span>✦</span><span>Waaz Bayan</span><span>✦</span></div></div>
+
+<section class="stats"><div class="wrap">
+  <div><b data-n="3">3</b><span>Days of festival</span></div>
+  <div><b data-n="3">3</b><span>Teams: Vikings, Trojans, Crackers</span></div>
+  <div><b data-n="34">34</b><span>Programs</span></div>
+  <div><b data-n="3">3</b><span>Languages: Urdu, English, Arabic</span></div>
+</div></section>
+
+<section class="about" id="about">
+  <div class="wrap grid">
+    <div>
+      <h2>Three days of Islamic culture, on one stage</h2>
+      <p class="lead">TALE-X is the art fest of Markaz Emirates Home for Kashmir Students. Students from Kashmir living and studying in Kerala come together to compete in speech, naat, qirath, translation, writing and Islamic arts, in Urdu, English and Arabic.</p>
+      <p class="lead" style="margin-top:12px">Three groups, A, B and C, compete across many programs over 22, 23 and 24 December 2026.</p>
+    </div>
+    <div class="quote">
+      <p>Under the guidance of Sheikh Aboobacker Ahmad, Grand Mufti of India, this home gives Kashmir’s students a place to learn and grow in Kerala.</p>
+      <small>Sheikh Aboobacker Ahmad, Grand Mufti of India</small>
+    </div>
+  </div>
+</section>
+
+<section id="groups">
+  <div class="wrap">
+    <h2>Vikings. Trojans. Crackers.</h2>
+    <p class="lead">81 students, 3 teams, 27 in each. Points from all programs add up to decide the TALE-X champion group.</p>
+    <div class="groups"><div class="g ga"><div class="big" aria-hidden="true">A</div><p class="gl">Group A</p><h3>Vikings</h3><div class="cnt"><b>27</b><span>students</span></div></div><div class="g gb"><div class="big" aria-hidden="true">B</div><p class="gl">Group B</p><h3>Trojans</h3><div class="cnt"><b>27</b><span>students</span></div></div><div class="g gc"><div class="big" aria-hidden="true">C</div><p class="gl">Group C</p><h3>Crackers</h3><div class="cnt"><b>27</b><span>students</span></div></div></div>
+  </div>
+</section>
+
+<section class="programs" id="programs">
+  <div class="wrap">
+    <h2>All 34 programs</h2>
+    <p class="lead">Speech, Naat, Qirath, translation, writing and many more. Choose a category.</p>
+    <div class="filters" role="group" aria-label="Filter programs">
+      <button aria-pressed="true" data-f="all">All</button>
+      <button aria-pressed="false" data-f="stage">On Stage</button>
+      <button aria-pressed="false" data-f="general">General</button>
+      <button aria-pressed="false" data-f="more">More programs</button>
+    </div>
+    <div class="blk" data-c="stage"><div class="bh"><h3>On Stage</h3><span>14 programs · performed live</span></div><div class="plist"><div class="p"><h3>Urdu Naat</h3></div><div class="p"><h3>Urdu Speech</h3></div><div class="p"><h3>Extempore Urdu Speech</h3></div><div class="p"><h3>English Speech</h3></div><div class="p"><h3>Extempore English Speech</h3></div><div class="p"><h3>Urdu Story Telling</h3></div><div class="p"><h3>English Story Telling</h3></div><div class="p"><h3>Arabic Speech</h3></div><div class="p"><h3>Qirath</h3></div><div class="p"><h3>Waaz Bayan</h3></div><div class="p"><h3>Poem Writing</h3></div><div class="p"><h3>English to Arabic Translation</h3></div><div class="p"><h3>English to Urdu Translation</h3></div><div class="p"><h3>Urdu to English Translation</h3></div></div></div><div class="blk" data-c="general"><div class="bh"><h3>General</h3><span>5 programs · open to all</span></div><div class="plist"><div class="p"><h3>Naat</h3></div><div class="p"><h3>Mushaira</h3></div><div class="p"><h3>Quiz</h3></div><div class="p"><h3>Picture Developing</h3></div><div class="p"><h3>Arabic Story</h3></div></div></div><div class="blk" data-c="more"><div class="bh"><h3>More programs</h3><span>15 programs · arts, memory and group events</span></div><div class="plist"><div class="p"><h3>Word Power</h3></div><div class="p"><h3>Magazine</h3></div><div class="p"><h3>Salam Raza</h3></div><div class="p"><h3>Calligraphy</h3></div><div class="p"><h3>Memory Test</h3></div><div class="p"><h3>Hizb</h3></div><div class="p"><h3>Burdah Azam</h3></div><div class="p"><h3>Salam Azan</h3></div><div class="p"><h3>Group Song</h3></div><div class="p"><h3>Poster Making</h3></div><div class="p"><h3>Qawwali</h3></div><div class="p"><h3>Arabic Naat</h3></div><div class="p"><h3>Hifz</h3></div><div class="p"><h3>Relay Change</h3></div><div class="p"><h3>Story</h3></div></div></div>
+  </div>
+</section>
+
+<section id="schedule">
+  <div class="wrap">
+    <h2>TALE-X Schedule</h2>
+    <p class="lead">22, 23 and 24 December 2026.</p>
+    <div class="soon">
+      <!-- PASTE YOUR SCHEDULE HERE: replace this whole .soon block with your own table or list -->
+      <p>The full schedule will be published here soon.</p>
+    </div>
+  </div>
+</section>
+
+<section class="venue" id="register">
+  <div class="wrap">
+    <div class="invite">
+      <p class="ar">بسم الله الرحمن الرحيم</p>
+      <p class="small">You are warmly invited to</p>
+      <h2 class="itlx">TALE-X</h2>
+      <p class="small">The Islamic Art Fest of Markaz Emirates Home for Kashmir Students</p>
+      <p class="when">22 · 23 · 24 December 2026</p>
+      <p class="small">Under the guidance of Sheikh Aboobacker Ahmad, Grand Mufti of India</p>
+      <a class="btn" href="tel:+917736201726">Call: +91 77362 01726</a>
+      <a class="btn ghost" href="https://wa.me/917736201726">WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<a class="float" href="#register">Register for TALE-X</a>
+
+<footer><div class="wrap">TALE-X Art Fest 2026. Markaz Emirates Home for Kashmir Students.</div></footer>
+
+<script>
+(function(){
+  var target=new Date('2026-12-22T09:00:00+05:30').getTime();
+  var ids=['cd','ch','cm','cs'];
+  function pad(n){return n<10?'0'+n:''+n}
+  function tick(){
+    var d=Math.max(0,target-Date.now());
+    var v=[Math.floor(d/864e5),Math.floor(d%864e5/36e5),Math.floor(d%36e5/6e4),Math.floor(d%6e4/1e3)];
+    ids.forEach(function(id,i){document.getElementById(id).textContent=pad(v[i])});
+  }
+  tick();setInterval(tick,1000);
+
+  var st=document.getElementById('stars');
+  for(var k=0;k<22;k++){var e=document.createElement('i');
+    e.style.cssText='left:'+Math.random()*100+'%;--s:'+(5+Math.random()*9)+'px;--d:'+(9+Math.random()*10)+'s;--l:-'+Math.random()*14+'s';
+    st.appendChild(e)}
+
+  var btns=document.querySelectorAll('.filters button'),blks=document.querySelectorAll('.blk');
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    btns.forEach(function(x){x.setAttribute('aria-pressed','false')});
+    b.setAttribute('aria-pressed','true');
+    var f=b.getAttribute('data-f');
+    blks.forEach(function(c){c.hidden=!(f==='all'||c.getAttribute('data-c')===f)});
+  })});
+
+  var nums=document.querySelectorAll('[data-n]');
+  if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){
+      if(!en.isIntersecting)return;io.unobserve(en.target);
+      var el=en.target,n=+el.dataset.n,t0=performance.now();
+      (function f(t){var k=Math.min(1,(t-t0)/1400);el.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(t0);
+    })},{threshold:.6});
+    nums.forEach(function(n){io.observe(n)});
+  }
+})();
+</script>
+</body>
+</html>
